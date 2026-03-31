@@ -1,0 +1,637 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Peace Books | Professional Bookkeeping & Payroll Services | Luton</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <style>
+        :root {
+            --navy: #1a2e4a;
+            --white: #ffffff;
+            --light-grey: #f4f4f4;
+            --teal: #1a7a6e;
+            --text-dark: #333333;
+            --text-light: #555555;
+            --border-color: #e0e0e0;
+            --font-main: 'Inter', sans-serif;
+            --section-padding: 80px 20px;
+            --max-width: 1200px;
+            --shadow-subtle: 0 4px 12px rgba(0, 0, 0, 0.05);
+            --shadow-hover: 0 8px 24px rgba(0, 0, 0, 0.1);
+            --border-radius-sm: 4px;
+            --border-radius-md: 8px;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            font-family: var(--font-main);
+            color: var(--text-dark);
+            background-color: var(--white);
+            line-height: 1.6;
+        }
+
+        img {
+            max-width: 100%;
+            display: block;
+        }
+
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+
+        .container {
+            max-width: var(--max-width);
+            margin: 0 auto;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 12px 28px;
+            font-weight: 600;
+            border-radius: var(--border-radius-sm);
+            text-align: center;
+            cursor: pointer;
+            transition: all 0.2s ease;
+            font-size: 1rem;
+            border: none;
+        }
+
+        .btn-navy {
+            background-color: var(--navy);
+            color: var(--white);
+        }
+
+        .btn-navy:hover {
+            background-color: #122136;
+        }
+
+        .btn-teal {
+            background-color: var(--teal);
+            color: var(--white);
+        }
+
+        .btn-teal:hover {
+            background-color: #125e54;
+        }
+
+        header {
+            position: sticky;
+            top: 0;
+            background-color: var(--white);
+            border-bottom: 1px solid var(--border-color);
+            z-index: 100;
+        }
+
+        .nav-container {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px;
+            max-width: var(--max-width);
+            margin: 0 auto;
+        }
+
+        .logo {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: var(--navy);
+        }
+
+        .nav-links {
+            display: flex;
+            gap: 32px;
+            list-style: none;
+            align-items: center;
+        }
+
+        .nav-links a {
+            font-weight: 500;
+            color: var(--text-dark);
+            transition: color 0.2s;
+        }
+
+        .nav-links a:hover {
+            color: var(--teal);
+        }
+
+        .hero {
+            background-color: var(--light-grey);
+            padding: var(--section-padding);
+        }
+
+        .hero-container {
+            display: flex;
+            align-items: center;
+            gap: 64px;
+        }
+
+        .hero-content {
+            flex: 1;
+        }
+
+        .hero-content h1 {
+            font-size: 3rem;
+            color: var(--navy);
+            line-height: 1.2;
+            margin-bottom: 24px;
+            font-weight: 700;
+        }
+
+        .hero-content p {
+            font-size: 1.125rem;
+            color: var(--text-light);
+            margin-bottom: 32px;
+        }
+
+        .hero-trust {
+            margin-top: 24px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 0.9rem;
+            color: var(--text-dark);
+            font-weight: 500;
+        }
+
+        .services {
+            background-color: var(--white);
+            padding: var(--section-padding);
+        }
+
+        .section-headline {
+            text-align: center;
+            font-size: 2.25rem;
+            color: var(--navy);
+            margin-bottom: 56px;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 32px;
+        }
+
+        .service-card {
+            padding: 40px;
+            border: 1px solid var(--border-color);
+            border-radius: var(--border-radius-md);
+            transition: box-shadow 0.3s ease, border-color 0.3s ease;
+        }
+
+        .service-card:hover {
+            box-shadow: var(--shadow-hover);
+            border-color: transparent;
+        }
+
+        .service-icon {
+            margin-bottom: 20px;
+            display: inline-block;
+            color: var(--teal);
+        }
+
+        .about {
+            background-color: var(--light-grey);
+            padding: var(--section-padding);
+        }
+
+        .about-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 64px;
+            align-items: center;
+        }
+
+        .testimonials-section {
+            padding: 80px 20px;
+            background: white;
+        }
+
+        .testimonials-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: 32px;
+        }
+
+        .testimonial-card {
+            padding: 32px;
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            transition: box-shadow 0.3s ease;
+        }
+
+        .testimonial-card:hover {
+            box-shadow: var(--shadow-hover);
+        }
+
+        .testimonial-card p {
+            font-style: italic;
+            margin: 16px 0;
+            color: var(--text-mid);
+        }
+
+        .client-name {
+            font-weight: 700;
+            color: var(--teal);
+        }
+
+        .client-title {
+            font-size: 0.85rem;
+            color: var(--text-light);
+        }
+
+        footer {
+            background-color: var(--navy);
+            color: var(--white);
+            padding: 64px 20px 32px;
+        }
+
+        @media (max-width: 768px) {
+            .hero-container {
+                flex-direction: column;
+            }
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+            .about-grid {
+                grid-template-columns: 1fr;
+            }
+            .testimonials-grid {
+                grid-template-columns: 1fr;
+            }
+            .nav-container {
+                flex-direction: column;
+                gap: 16px;
+            }
+        }
+
+        .free-offer-section {
+            background-color: #edf4f6;
+            padding: 80px 0;
+        }
+
+        .free-offer-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 40px;
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 64px;
+            align-items: center;
+        }
+
+        .free-offer-image img {
+            width: 100%;
+            height: 100%;
+            max-height: 520px;
+            object-fit: cover;
+            border-radius: 12px;
+            display: block;
+        }
+
+        .free-offer-content {
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+
+        .free-offer-heading {
+            font-size: 2.75rem;
+            font-weight: 700;
+            line-height: 1.15;
+            color: #1a3a5c;
+            margin: 0;
+        }
+
+        .free-offer-body {
+            font-size: 1rem;
+            line-height: 1.65;
+            color: #4a5568;
+            margin: 0;
+        }
+
+        .free-offer-list {
+            list-style: none;
+            margin: 0;
+            padding: 0;
+            display: flex;
+            flex-direction: column;
+            gap: 14px;
+        }
+
+        .free-offer-list li {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            font-size: 1rem;
+            color: #2d3748;
+        }
+
+        .free-offer-check {
+            width: 18px;
+            height: 18px;
+            flex-shrink: 0;
+            color: #2a7f8f;
+        }
+
+        .free-offer-btn {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            margin-top: 8px;
+            padding: 14px 28px;
+            background-color: #2a7f8f;
+            color: #ffffff;
+            border-radius: 6px;
+            font-size: 1rem;
+            font-weight: 600;
+            text-decoration: none;
+            align-self: flex-start;
+            transition: background-color 0.2s ease;
+        }
+
+        .free-offer-btn:hover {
+            background-color: #1f6370;
+        }
+
+        @media (max-width: 768px) {
+            .free-offer-inner {
+                grid-template-columns: 1fr;
+                gap: 36px;
+                padding: 0 20px;
+            }
+            .free-offer-section {
+                padding: 56px 0;
+            }
+            .free-offer-heading {
+                font-size: 2rem;
+            }
+            .free-offer-image img {
+                max-height: 280px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="container nav-container">
+            <div>
+                <a href="#" class="logo">Peace Books</a>
+                <div style="font-size: 0.7rem; color: var(--navy); margin-top: 2px;">BOOKKEEPING AND PAYROLL SERVICES</div>
+            </div>
+            <ul class="nav-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#services">Services</a></li>
+                <li><a href="#offer">Free Review</a></li>
+                <li><a href="#testimonials">Testimonials</a></li>
+                <li><a href="#contact">Contact</a></li>
+                <li><a href="#contact" class="btn btn-navy" style="color: white;">Request a Callback</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <main>
+        <!-- SECTION: Hero -->
+        <section id="home" class="hero">
+            <div class="container hero-container">
+                <div class="hero-content">
+                    <div style="background: var(--navy); color: white; display: inline-block; padding: 4px 12px; border-radius: 20px; font-size: 0.8rem; font-weight: 600; margin-bottom: 16px;">
+                        Luton's Trusted Bookkeeping & Payroll Specialists</div>
+                    <h1>Let us save you from your bookkeeping nightmare.</h1>
+                    <p>Hate doing the books? <strong>We love it!</strong> Professional bookkeeping, payroll, and HR support services that give you back the time to focus on what matters — your business.</p>
+                    <a href="#contact" class="btn btn-teal">Book Your Free 1-Hour Review</a>
+                    <div class="hero-trust">
+                        <span style="color: #f6ad55;">★★★★★</span>
+                        <span>Rated 5 Stars by Our Clients</span>
+                    </div>
+                </div>
+                <div style="flex: 1;">
+                    <img src="about-team.jpg" alt="Peace Books team"
+                        style="width: 100%; border-radius: 16px; box-shadow: 0 4px 12px rgba(0,0,0,0.05);"
+                        onerror="this.src='https://placehold.co/800x600/1a7a6e/white?text=Peace+Books'">
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION: Services -->
+        <section id="services" class="services">
+            <div class="container">
+                <h2 class="section-headline">Everything your business needs, under one roof</h2>
+                <div class="services-grid">
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M4 4H20C21.1 4 22 4.9 22 6V18C22 19.1 21.1 20 20 20H4C2.9 20 2 19.1 2 18V6C2 4.9 2.9 4 4 4Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M22 6L12 13L2 6" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3>Complete Bookkeeping</h3>
+                        <p>Timely bookkeeping done for you. We work with you to set up a system and schedule that works for your business.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 2V4M12 20V22M4 12H2M6.5 6.5L5 5M17.5 6.5L19 5M6.5 17.5L5 19M17.5 17.5L19 19" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                <circle cx="12" cy="12" r="4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M22 12H20" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3>Payroll Services</h3>
+                        <p>Professional, efficient payroll services that are very good value for money. Let us handle your payroll stress.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M20 21V19C20 16.8 18.2 15 16 15H8C5.8 15 4 16.8 4 19V21" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                <circle cx="12" cy="7" r="4" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3>VAT & HMRC Forms</h3>
+                        <p>Complete support with VAT returns and all HMRC forms — we'll make sure everything is filed correctly and on time.</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon">
+                            <svg width="40" height="40" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 2L2 7L12 12L22 7L12 2Z" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M2 17L12 22L22 17" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                                <path d="M2 12L12 17L22 12" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </div>
+                        <h3>HR Support Service</h3>
+                        <p>Free HR audit to assess your exposure to risk. Ensure you're complying with employment law requirements.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION: About -->
+        <section id="about" class="about">
+            <div class="container about-grid">
+                <div>
+                    <img src="pexels-shootsaga-31851560.jpg" alt="Allison and the Peace Books team"
+                        style="width: 100%; height: 400px; object-fit: cover; border-radius: 16px; box-shadow: 0 4px 12px rgba(0,0,0,0.05);"
+                        onerror="this.src='https://placehold.co/700x500/1a7a6e/white?text=Peace+Books+Team'">
+                </div>
+                <div>
+                    <h2 style="font-size: 2.25rem; color: var(--navy); margin-bottom: 24px;">Your business buddies — here to help you grow</h2>
+                    <p>Led by Allison, Peace Books is dedicated to taking the pain out of bookkeeping. We give you back the time to focus on what really matters — your business and your life.</p>
+                    <p>Whether you're a new startup or an established business, we offer flexible, friendly, and professional support. From bookkeeping and payroll to VAT and HR, we've got you covered.</p>
+                    <ul style="list-style: none; margin-top: 24px;">
+                        <li style="margin-bottom: 12px; font-weight: 500;">✓ Free 1-hour review of your books</li>
+                        <li style="margin-bottom: 12px; font-weight: 500;">✓ Free HR audit to assess risk</li>
+                        <li style="margin-bottom: 12px; font-weight: 500;">✓ Friendly, supportive service</li>
+                        <li style="margin-bottom: 12px; font-weight: 500;">✓ Save time — focus on your business</li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <!-- FREE OFFER SECTION -->
+        <section id="offer" class="free-offer-section">
+            <div class="free-offer-inner">
+                <div class="free-offer-content">
+                    <h2 class="free-offer-heading">Free 1-Hour Bookkeeping Review</h2>
+                    <p class="free-offer-body">
+                        Have you got a bookkeeping backlog? Do you feel like you aren't in control and you don't know how your business is really doing financially?
+                    </p>
+                    <ul class="free-offer-list">
+                        <li><svg class="free-offer-check" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 8.5L6.5 12L13 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>No-obligation review</li>
+                        <li><svg class="free-offer-check" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 8.5L6.5 12L13 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Get back on track</li>
+                        <li><svg class="free-offer-check" viewBox="0 0 16 16" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M3 8.5L6.5 12L13 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg>Free HR audit also available</li>
+                    </ul>
+                    <a href="#contact" class="free-offer-btn">Claim Your Free Review &#8599;</a>
+                </div>
+                <div class="free-offer-image">
+                    <img src="https://images.unsplash.com/photo-1554224155-6726b3ff858f?w=800&q=80" alt="Bookkeeping review" loading="lazy" />
+                </div>
+            </div>
+        </section>
+        <!-- END FREE OFFER SECTION -->
+
+        <!-- SECTION: Testimonials -->
+        <section id="testimonials" class="testimonials-section">
+            <div class="container">
+                <h2 class="section-headline">What our clients say</h2>
+                <div class="testimonials-grid">
+                    <div class="testimonial-card">
+                        <p>⭐⭐⭐⭐⭐</p>
+                        <p>"Allison and her team have been great. I started my business last year and they have been very supportive and patient. I can't recommend them highly enough."</p>
+                        <p class="client-name">Diana Boie</p>
+                        <p class="client-title">Cleans Vundabar</p>
+                    </div>
+                    <div class="testimonial-card">
+                        <p>⭐⭐⭐⭐⭐</p>
+                        <p>"100% reliable. Allison is always helpful, friendly and informative. If you want to save yourself a lot of time so you can focus on your business, Allison is the answer."</p>
+                        <p class="client-name">Melanie Dimitriou</p>
+                        <p class="client-title">Autentico</p>
+                    </div>
+                    <div class="testimonial-card">
+                        <p>⭐⭐⭐⭐⭐</p>
+                        <p>"When I first met Allison she talked about how she took the pain out of bookkeeping for her clients and gave them back time. That's exactly what she's done for me."</p>
+                        <p class="client-name">Will Skentelbery</p>
+                        <p class="client-title">Skentelbery Financial Planning</p>
+                    </div>
+                    <div class="testimonial-card">
+                        <p>⭐⭐⭐⭐⭐</p>
+                        <p>"My payroll services are provided by Peace Bookkeeping. They are professional, efficient and very good value for money."</p>
+                        <p class="client-name">Laura Kennedy</p>
+                        <p class="client-title">Care as you like it Ltd</p>
+                    </div>
+                    <div class="testimonial-card">
+                        <p>⭐⭐⭐⭐⭐</p>
+                        <p>"One of the best business decisions to date. This is the kind of service you cannot possibly grow your business without. Peace Bookkeeping - your business buddies!"</p>
+                        <p class="client-name">Maciek Oleksiak</p>
+                        <p class="client-title">Computer Forge Ltd</p>
+                    </div>
+                    <div class="testimonial-card">
+                        <p>⭐⭐⭐⭐⭐</p>
+                        <p>"Allison and her team are simply amazing. Nothing more reassuring than knowing your numbers add! Recommend 100%."</p>
+                        <p class="client-name">Dale Hardiman</p>
+                        <p class="client-title"></p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION: CTA -->
+        <section style="background: var(--navy); color: white; text-align: center; padding: 80px 20px;">
+            <div class="container">
+                <h2 style="font-size: 2.5rem; margin-bottom: 16px;">Ready to stop hating your books?</h2>
+                <p style="margin-bottom: 32px; opacity: 0.9;">Book your free, no-obligation 1-hour review today and get back on track.</p>
+                <div style="display: flex; gap: 20px; justify-content: center;">
+                    <a href="#contact" class="btn" style="background: white; color: var(--navy);">Request a Callback</a>
+                    <a href="#contact" class="btn btn-teal">Book Free Review</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SECTION: Contact -->
+        <section id="contact" style="padding: 80px 20px; background: var(--light-grey);">
+            <div class="container" style="display: grid; grid-template-columns: 1.5fr 1fr; gap: 64px; align-items: center;">
+                <div style="background: white; padding: 40px; border-radius: 12px; box-shadow: var(--shadow-subtle);">
+                    <form onsubmit="event.preventDefault(); alert('Thank you! Allison will be in touch soon.');">
+                        <div style="margin-bottom: 20px;"><label style="display: block; margin-bottom: 8px; font-weight: 500;">Full Name</label><input type="text" style="width: 100%; padding: 12px; border: 1px solid var(--border-color); border-radius: 4px;"></div>
+                        <div style="margin-bottom: 20px;"><label style="display: block; margin-bottom: 8px; font-weight: 500;">Email</label><input type="email" style="width: 100%; padding: 12px; border: 1px solid var(--border-color); border-radius: 4px;"></div>
+                        <div style="margin-bottom: 20px;"><label style="display: block; margin-bottom: 8px; font-weight: 500;">Phone</label><input type="tel" style="width: 100%; padding: 12px; border: 1px solid var(--border-color); border-radius: 4px;"></div>
+                        <div style="margin-bottom: 20px;"><label style="display: block; margin-bottom: 8px; font-weight: 500;">How can we help?</label><select style="width: 100%; padding: 12px; border: 1px solid var(--border-color); border-radius: 4px;">
+                            <option>Bookkeeping</option>
+                            <option>Payroll</option>
+                            <option>VAT Returns</option>
+                            <option>HR Support</option>
+                            <option>Free 1-Hour Review</option>
+                        </select></div>
+                        <div style="margin-bottom: 20px;"><label style="display: block; margin-bottom: 8px; font-weight: 500;">Message</label><textarea style="width: 100%; padding: 12px; border: 1px solid var(--border-color); border-radius: 4px; height: 120px;"></textarea></div>
+                        <button type="submit" class="btn btn-navy" style="width: 100%;">Send Enquiry</button>
+                    </form>
+                </div>
+                <div style="display: flex; flex-direction: column; gap: 32px; text-align: center;">
+                    <div>
+                        <strong>📞 01582 227902</strong>
+                        <p>allison@peacebooks.co.uk</p>
+                    </div>
+                    <div>
+                        <strong>📍 Luton, Bedfordshire</strong>
+                        <p>Office hours: Mon–Fri, 9am–5pm</p>
+                        <p style="margin-top: 12px;">✨ Free 1-hour bookkeeping review available</p>
+                        <p>✨ Free HR audit for your business</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 20px;">
+            <div>
+                <p>&copy; 2026 Peace Books. All rights reserved.</p>
+                <p style="font-size: 0.8rem; margin-top: 8px;">Peace Bookkeeping and Payroll Services — Your business buddies</p>
+            </div>
+            <div style="display: flex; gap: 24px;">
+                <a href="#" style="color: #a0aec0;">Privacy Policy</a>
+                <a href="#" style="color: #a0aec0;">Terms of Use</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+
+</html>
